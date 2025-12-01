@@ -272,18 +272,3 @@ expo build:android
 - Configure CORS for production domain
 - Deploy to Railway, Render, or AWS
 
-## 📄 License
-
-This project is open source and available for educational purposes.
-
-## 🤝 Contributing
-
-This is a demonstration project. Feel free to fork and modify for your needs.
-
-## 📧 Support
-
-For issues or questions, refer to the documentation files or create an issue.
-
----
-
-**Ready to use!** Follow the Quick Start guide above to get running in minutes.
